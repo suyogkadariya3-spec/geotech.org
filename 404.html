@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found | Geo-tech Consult &amp; Research Centre (P) Ltd.</title>
+  <meta name="robots" content="noindex">
+  <style>
+    body{margin:0;min-height:100vh;display:grid;place-items:center;text-align:center;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#fff;background:linear-gradient(150deg,#170c33,#3a1c71);padding:1.5rem}
+    img{width:110px;height:110px;margin:0 auto 1rem}
+    h1{font-size:clamp(2rem,6vw,3.4rem);margin:.2em 0}
+    p{color:#d8d0ee;max-width:480px;margin:0 auto 1.6rem}
+    a{display:inline-block;background:#1f8f3f;color:#fff;text-decoration:none;font-weight:600;padding:.9rem 1.7rem;border-radius:999px}
+  </style>
+</head>
+<body>
+  <main>
+    <h1>404 — Ground not found</h1>
+    <p>The page you are looking for doesn’t exist or has moved. Let’s get you back on solid footing.</p>
+    <a href="./">Back to Home</a>
+  </main>
+  <script>
+    // Make the "Back to Home" link work on GitHub Pages project sites (https://user.github.io/repo/...)
+    (function () {
+      var parts = location.pathname.split("/").filter(Boolean);
+      var isProjectSite = location.hostname.endsWith("github.io") && parts.length > 0;
+      var base = isProjectSite ? "/" + parts[0] + "/" : "/";
+      document.querySelector("a").setAttribute("href", base);
+      var img = document.createElement("img");
+      img.src = base + "assets/logo.png";
+      img.alt = "Geo-tech Consult & Research Centre logo";
+      img.width = 110; img.height = 110;
+      document.querySelector("main").insertBefore(img, document.querySelector("h1"));
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace https://YOUR-USERNAME.github.io/YOUR-REPO/ with your real site URL after deployment -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPO/</loc></url>
+  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPO/about.html</loc></url>
+  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPO/services.html</loc></url>
+  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPO/projects.html</loc></url>
+  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPO/team.html</loc></url>
+  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPO/contact.html</loc></url>
+</urlset>
